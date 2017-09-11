@@ -1,0 +1,7 @@
+Welcome to the onplus.github.io wiki!
+
+测试
+
+乱码
+
+<font color=red>内容</font>
